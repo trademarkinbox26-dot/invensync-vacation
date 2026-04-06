@@ -1,0 +1,5 @@
+{
+  "name": "Invensync Vacation Management",
+  "description": "A comprehensive vacation management platform for Invensync employees, integrated with Google Calendar.",
+  "requestFramePermissions": []
+}
